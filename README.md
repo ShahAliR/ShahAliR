@@ -1,27 +1,23 @@
-### Hi there 👋I am Alireza, a cognitive neuroscientist and really passionate about data analytics.
+# Hi, I'm Alireza 👋
 
-- ⚡ I love Coding, Reading, Horse riding and Mountain climbing. 
-- 🌱 I’m currently learning Microsoft Power BI.
-- 👯 I’m looking for opportunities to put my data analytics knowledge into practice within the industry.  
-- 📊 Repos for my most recent projects:
-  - :smoking:Smoking Prevalence in South Holland Province
-  - :mask:Forecasting Total Deaths due to Coronavirus Disease(COVID-19)   
+Cognitive neuroscientist at Universitätsmedizin Greifswald (AG Kognitive Neurologie, DFG-funded MeMoSLAP Research Unit). I work on resting-state and task-based fMRI, non-invasive brain stimulation (tDCS), and machine-learning analysis of brain connectivity.
 
+## What I work on
+- fMRI analysis pipelines (fMRIPrep, CONN, SPM12, FSL) in MATLAB and Python
+- Predicting individual learning from baseline resting-state connectivity (elastic-net models, nested cross-validation, permutation testing)
+- Selecting network-level targets for focal tDCS-fMRI studies
 
-📫 How to reach me:
-- :e-mail:(shahbabaie.ar@gmail.com)
-- :link: [Linkedin](https://www.linkedin.com/in/alireza-shahbabaie/)
-<!--
-**ShahAliR/ShahAliR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured project
+**[memoslap-denoising-pipeline](https://github.com/ShahAliR/memoslap-denoising-pipeline)**
+An open-source MATLAB pipeline (SPM12, CONN in batch mode) that denoises resting-state fMRI from fMRIPrep-preprocessed BIDS data. MeMoSLAP collaborators use it.
 
-Here are some ideas to get you started:
+## Tools
+Python (scikit-learn, Nilearn, nibabel, Nipype, pandas) · MATLAB · R · SQL · Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Earlier projects
+- Smoking prevalence in South Holland Province
+- Forecasting total deaths due to COVID-19
+
+## Find me
+- Publications: [Google Scholar](ADD-YOUR-SCHOLAR-LINK)
+- Email: Alireza.Shahbabaie@med.uni-greifswald.de
