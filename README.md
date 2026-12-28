@@ -19,7 +19,7 @@ Analysis pipeline for a machine-learning study that predicts object-location and
 - Niemann, Shahbabaie et al. (2024). Neuronavigated focalized tDCS administered during fMRI. *JoVE*. [doi](https://doi.org/10.3791/67155)
 - Meinzer, Shahbabaie et al. (2024). Investigating the neural mechanisms of tDCS effects on human cognition. *Frontiers in Neuroscience*. [doi](https://doi.org/10.3389/fnins.2024.1389651)
 
-Full list: [Google Scholar]([https://scholar.google.com/citations?user=cVGgJ-sAAAAJ&hl=en])
+Full list: [Google Scholar](https://scholar.google.com/citations?user=cVGgJ-sAAAAJ&hl=en)
 
 ## Tools
 Python (scikit-learn, Nilearn, nibabel, Nipype, pandas) · MATLAB · R · SQL · Git/GitHub
