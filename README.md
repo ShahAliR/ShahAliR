@@ -7,19 +7,16 @@ Cognitive neuroscientist at Universitätsmedizin Greifswald (AG Kognitive Neurol
 - Predicting individual learning from baseline resting-state connectivity (elastic-net models, nested cross-validation, permutation testing)
 - Selecting network-level targets for focal tDCS-fMRI studies
 
-## Projects
+## Featured project
 **[memoslap-denoising-pipeline](https://github.com/ShahAliR/memoslap-denoising-pipeline)**
 An open-source MATLAB pipeline (SPM12, CONN in batch mode) that denoises resting-state fMRI from fMRIPrep-preprocessed BIDS data. MeMoSLAP collaborators use it.
-
-**(ADD-REPO-LINK)**
-Analysis pipeline for a machine-learning study that predicts object-location and language learning from resting-state connectivity in a pre-registered tDCS cohort (with the Applied Machine Learning group at Forschungszentrum Jülich).
 
 ## Selected publications
 - Shahbabaie et al. (2026). Multimodal imaging-based targeting approach for network-level brain stimulation. *Frontiers in Neuroscience*. [doi](https://doi.org/10.3389/fnins.2026.1803897)
 - Niemann, Shahbabaie et al. (2024). Neuronavigated focalized tDCS administered during fMRI. *JoVE*. [doi](https://doi.org/10.3791/67155)
 - Meinzer, Shahbabaie et al. (2024). Investigating the neural mechanisms of tDCS effects on human cognition. *Frontiers in Neuroscience*. [doi](https://doi.org/10.3389/fnins.2024.1389651)
 
-Full list: [Google Scholar](https://scholar.google.com/citations?user=cVGgJ-sAAAAJ&hl=en)
+Full list: [Google Scholar](https://scholar.google.com/citations?user=cVGgJ-sAAAAJ)
 
 ## Tools
 Python (scikit-learn, Nilearn, nibabel, Nipype, pandas) · MATLAB · R · SQL · Git/GitHub
