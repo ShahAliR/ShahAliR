@@ -11,7 +11,7 @@ Cognitive neuroscientist at Universitätsmedizin Greifswald (AG Kognitive Neurol
 **[memoslap-denoising-pipeline](https://github.com/ShahAliR/memoslap-denoising-pipeline)**
 An open-source MATLAB pipeline (SPM12, CONN in batch mode) that denoises resting-state fMRI from fMRIPrep-preprocessed BIDS data. MeMoSLAP collaborators use it.
 
-**[ADD-REPO-NAME](ADD-REPO-LINK)**
+**(ADD-REPO-LINK)**
 Analysis pipeline for a machine-learning study that predicts object-location and language learning from resting-state connectivity in a pre-registered tDCS cohort (with the Applied Machine Learning group at Forschungszentrum Jülich).
 
 ## Selected publications
